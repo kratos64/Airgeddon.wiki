@@ -1,0 +1,2 @@
+Welcome to the Airgeddon wiki!
+Airgeddon is a multi-Bash network auditor capable of Wi-Fi jamming. This capability allows you to target and disconnect devices from a wireless network, all without needing to join it. Wifi jamming and hacking software
